@@ -1,15 +1,22 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include "soma.h"
+
+void definirNumeros(int *n1, int *n2){
+    printf("\nQuais numeros deseja resalizar a operação?");
+    scanf("%d %d", n1, n2);
+
+}
 
 int main() {
-    int option;
+    int option, resul=0, n1, n2;
     printf("\nCalculadora iniciada. \nQual operação deseja executar?.");
     printf("\nSoma - 1. \nSubtração - 2\n");
     scanf("%d", &option);
     if (option == 1) {
-        //escolher numeros
-        //soma()
-        return option;
+        definirNumeros(&n1, &n2);
+        resul = soma(n1, n2);
+        return 0;
     } else if (option == 2) {
         // escolher numeros
         //subtração
