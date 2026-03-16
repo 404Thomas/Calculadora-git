@@ -8,4 +8,6 @@ add_executable(GitCalculadora main.c
         soma.h
         subtracao.c
         subtracao.h
+        multiplicacao.c
+        multiplicacao.h
 )
